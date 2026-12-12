@@ -1,4 +1,4 @@
-# Predictive Maintenance Dashboard
+# my_maintenance_dashboard
 
 A runnable educational demo for streaming industrial sensor telemetry, 24-hour failure-risk classification, dashboard visualization, and threshold-based alerts.
 
